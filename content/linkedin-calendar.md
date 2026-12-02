@@ -387,7 +387,7 @@ Keep a results log. Start Friday.
 
 Most of us can't remember what we fixed in March, so when review time comes in December or an interviewer asks "what did you deliver?", you end up guessing and underselling the work you actually did.
 
-Here's the habit I'd build. Every Friday, take 10 minutes. Write 3 lines on what you fixed and what it moved. Cost. Quality. Delivery. Time.
+Here's the habit I'd build. Every Friday, take 10 minutes. Write 3 lines. Cost. Quality. Delivery. Time.
 
 Say you cut a 5-day approval process to 2. One line. Say a recurring defect stopped showing up for 8 weeks after you changed how the work gets checked at the start instead of the end. Another line. By June you've got 70 or more.
 
