@@ -377,3 +377,21 @@ It feels slow. I get it. But by week 3 you'll chase fewer updates and spend your
 
 What's one open issue on your list today with no single owner?
 ```
+
+## 2026-12-02 | Wed | Career: Keep a results log
+
+Score: 100 (li-human). Status: DRAFT, awaiting "post it".
+
+```
+Keep a results log. Start Friday.
+
+Most of us can't remember what we fixed in March, so when review time comes in December or an interviewer asks "what did you deliver?", you end up guessing and underselling the work you actually did.
+
+Here's the habit I'd build. Every Friday, take 10 minutes. Write 3 lines on what you fixed and what it moved. Cost. Quality. Delivery. Time.
+
+Say you cut a 5-day approval process to 2. One line. Say a recurring defect stopped showing up for 8 weeks after you changed how the work gets checked at the start instead of the end. Another line. By June you've got 70 or more.
+
+You won't use most of them. Fine. You'll have proof when it counts, and you'll see which work actually moves results and which just keeps you busy.
+
+What's on your log this week?
+```
