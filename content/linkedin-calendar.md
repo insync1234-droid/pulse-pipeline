@@ -395,3 +395,21 @@ You won't use most of them. Fine. You'll have proof when it counts, and you'll s
 
 What's on your log this week?
 ```
+
+## 2026-12-09 | Wed | Leadership: Remove blockers, not add tasks
+
+Score: 100 (li-human). Status: DRAFT, awaiting "post it".
+
+```
+Your team doesn't need more tasks from you. They need fewer blockers.
+
+Say you check in with 8 people on a Tuesday and ask each one the same question: "What's the 1 thing slowing you down right now?" You'll hear about a missing approval, a report nobody reads, a tool that crashes twice a day, and a handoff that waits 3 days for a signature.
+
+None of that shows up in a status update. All of it costs you time, quality and money.
+
+So I'd write every answer down. All of them. Then I'd pick 2 I can kill by Friday. Not 8. Two.
+
+Do that every week and by March you've cleared 20 or more. The team notices. Output goes up without anyone working longer.
+
+What's the one blocker your team has stopped mentioning because they think nobody will fix it?
+```
