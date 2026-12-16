@@ -413,3 +413,21 @@ Do that every week and by March you've cleared 20 or more. The team notices. Out
 
 What's the one blocker your team has stopped mentioning because they think nobody will fix it?
 ```
+
+## 2026-12-16 | Wed | Career: Take the problem nobody wants
+
+Score: 100 (li-human). Status: DRAFT, awaiting "post it".
+
+```
+Want the bigger role? Take the problem nobody wants.
+
+Every team has one. The report that's always late. The handoff that breaks every Monday. The cost line that's been over budget for 6 months and everyone has quietly stopped talking about it.
+
+Say you volunteer for it in January. You map it, find the 2 or 3 causes, fix 1 by February and show the number moving by March. Now you're the person who fixes things. That sticks.
+
+That's what gets you noticed for the next level. Not the title you ask for. The mess you clean up.
+
+It's risky. Fine. You might miss, but you'll still learn more in 90 days than you would in a whole year of safe, comfortable work, and your manager gets to see exactly how you think when it counts.
+
+What's the problem on your team that's been waiting for an owner?
+```
