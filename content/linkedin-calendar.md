@@ -431,3 +431,21 @@ It's risky. Fine. You might miss, but you'll still learn more in 90 days than yo
 
 What's the problem on your team that's been waiting for an owner?
 ```
+
+## 2026-12-23 | Wed | Leadership: The year-end stop/keep/fix review
+
+Score: 100 (li-human). Status: DRAFT, awaiting "post it".
+
+```
+Before 2026 ends, run one honest review with your team. Three questions. 30 minutes.
+
+What should we stop doing? Every team carries work that made sense in March and doesn't now, like the report nobody reads or the meeting that never changes a single decision, and you'd be surprised how much of the week it eats.
+
+What should we keep? You'll want to say it out loud, so we don't let it quietly fade in January.
+
+What's the 1 fix that would move cost, quality or delivery the most in Q1 2027? Not 5. One.
+
+Say you walk out with 2 things to stop, 2 to keep and 1 fix with an owner and a date. That beats a 20-slide goal deck. You'll use it. We all will.
+
+What would you and your team put at the top of the stop list?
+```
